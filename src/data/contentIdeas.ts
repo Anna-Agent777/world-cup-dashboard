@@ -1,0 +1,43 @@
+import { ContentIdea } from "../types";
+
+export const contentIdeas: ContentIdea[] = [
+  {
+    id: "C01",
+    match: "东道主 A vs 欧洲劲旅 B",
+    title: "揭幕夜的情绪张力",
+    type: "球迷情绪",
+    platforms: ["朋友圈", "小红书", "公众号"],
+    angle: "从现场气氛切入，讲一个‘看球像参加节日’的开场。",
+    opening: "世界杯一开场，现场的灯光和呐喊就把人拉进去了。",
+    image: "球场全景 + 记分牌 + 观众席灯光",
+    status: "可发布",
+    note: "适合开赛夜发。",
+    source: "mock://world-cup-dashboard/content/C01",
+  },
+  {
+    id: "C02",
+    match: "中东速度派 E vs 亚洲韧性派 F",
+    title: "逆转比比分更有故事",
+    type: "逆转",
+    platforms: ["视频号", "抖音", "朋友圈"],
+    angle: "讲战术变化如何带来比赛走势反转。",
+    opening: "有些比赛，真正的悬念都藏在下半场。",
+    image: "下半场进攻图 + 球员庆祝镜头",
+    status: "待整理",
+    note: "适合做短视频口播。",
+    source: "mock://world-cup-dashboard/content/C02",
+  },
+  {
+    id: "C03",
+    match: "非洲黑马 D",
+    title: "黑马球队为什么容易出圈",
+    type: "黑马球队",
+    platforms: ["公众号", "小红书", "GitHub案例展示"],
+    angle: "从‘反差感’和‘集体叙事’分析热度来源。",
+    opening: "真正能把人留住的，不只是赢球，还有故事。",
+    image: "球队合影 + 赛后庆祝",
+    status: "可发布",
+    note: "适合知识型内容。",
+    source: "mock://world-cup-dashboard/content/C03",
+  },
+];
