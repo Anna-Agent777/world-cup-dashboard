@@ -33,6 +33,14 @@ World Cup Match Dashboard
 
 ## 本地启动
 
+先进入项目目录：
+
+```bash
+cd /Users/apple/Documents/Codex/2026-06-17/github-world-cup-match-dashboard-github
+```
+
+然后安装并启动：
+
 ```bash
 npm install
 npm run dev
